@@ -39,6 +39,15 @@ export const projects: Project[] = [
     language: "Python",
     category: "Applications",
   },
+  {
+    name: "capa-analyze",
+    description:
+      "Turns capa run bundles into mass loss rate and back-face temperature curves with uncertainty, from a desktop app, the command line, or Python.",
+    github: "https://github.com/GraysonBellamy/capa-analyze",
+    docs: "https://analyze.graysonbellamy.dev/",
+    language: "Python",
+    category: "Applications",
+  },
 
   // ── Instrument drivers ────────────────────────────────────────────────────
   {
@@ -65,6 +74,15 @@ export const projects: Project[] = [
       "Async Python driver for Servomex SERVOPRO 4000-series gas analysers — one channel-oriented API over Continuous ASCII, Modbus RTU, and Modbus ASCII.",
     github: "https://github.com/GraysonBellamy/servomexlib",
     docs: "https://servomexlib.graysonbellamy.dev/",
+    language: "Python",
+    category: "Instrument drivers",
+  },
+  {
+    name: "fujilib",
+    description:
+      "Async Python driver for Fuji Electric ZP-series NDIR gas analyzers (ZPA, also sold as the CAI / ENVEA ZPA) over Modbus RTU.",
+    github: "https://github.com/GraysonBellamy/fujilib",
+    docs: "https://fujilib.graysonbellamy.dev/",
     language: "Python",
     category: "Instrument drivers",
   },
@@ -118,7 +136,8 @@ export const projects: Project[] = [
   // ── Analysis & data ───────────────────────────────────────────────────────
   {
     name: "pyngb",
-    description: "Parse and analyze NETZSCH STA and dilatometer NGB files in Python.",
+    description:
+      "Read NETZSCH NGB files (STA, DSC, TGA, dilatometer) in Python, or convert them to CSV in your browser.",
     github: "https://github.com/GraysonBellamy/pyngb",
     docs: "https://pyngb.graysonbellamy.dev/",
     language: "Python",
@@ -135,7 +154,8 @@ export const projects: Project[] = [
   },
   {
     name: "psplines",
-    description: "P-splines (penalized B-splines) implementation for Python.",
+    description:
+      "Smooth noisy data in Python with P-splines (penalized B-splines), including derivatives, uncertainty, and automatic smoothing selection.",
     github: "https://github.com/GraysonBellamy/psplines",
     docs: "https://psplines.graysonbellamy.dev/",
     language: "Python",
@@ -148,6 +168,15 @@ export const projects: Project[] = [
     github: "https://github.com/GraysonBellamy/pyfds",
     docs: "https://pyfds.graysonbellamy.dev/",
     language: "Python",
+    category: "Analysis & data",
+  },
+  {
+    name: "Pyrolysis.jl",
+    description:
+      "Simulates the pyrolysis of materials under high heat flux in Julia, with a moving finite-volume mesh, Arrhenius kinetics, gas transport, and in-depth radiation.",
+    github: "https://github.com/GraysonBellamy/Pyrolysis.jl",
+    docs: "https://pyrolysis.graysonbellamy.dev/",
+    language: "Julia",
     category: "Analysis & data",
   },
 ];

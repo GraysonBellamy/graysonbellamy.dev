@@ -1,0 +1,22 @@
+---
+// Built to /404.html. Cloudflare Pages serves it, with a 404 status, for any
+// address that doesn't exist. Without this file it serves the homepage instead.
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { profile } from "../data/profile";
+---
+
+<BaseLayout
+  title={`Page not found | ${profile.name}`}
+  description="This page doesn't exist."
+  noindex
+>
+  <main class="hero">
+    <div class="wrap">
+      <h1>Page not found</h1>
+      <p class="tagline">There's nothing at this address.</p>
+      <ul class="links">
+        <li><a href="/">See all projects</a></li>
+      </ul>
+    </div>
+  </main>
+</BaseLayout>
